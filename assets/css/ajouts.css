@@ -1,0 +1,21 @@
+/* Ajouts SEO : à charger après style.css */
+.phero__title--long { font-size: clamp(36px, 5.6vw, 84px); }
+.faq__grid { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+.faq__intro { display: flex; flex-direction: column; align-items: flex-start; gap: 28px; }
+.faq__list { background: var(--color-bone-white); border-radius: var(--radius-cards); padding: 12px var(--card-padding); }
+.faq details { border-bottom: 1px solid var(--color-oat); }
+.faq details:last-child { border-bottom: 0; }
+.faq summary { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 20px 0; cursor: pointer; font-weight: 500; font-size: 18px; line-height: 1.35; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; flex: none; font: 400 24px/1 var(--font-dm-mono); }
+.faq details[open] summary::after { content: '\2013'; }
+.faq details p { padding: 0 32px 24px 0; max-width: 60ch; }
+.faq details a { border-bottom: 1px solid currentColor; }
+.voir { padding-top: 0; }
+@media (min-width: 601px) { .ville { white-space: nowrap; } }
+.voir__list { display: flex; flex-wrap: wrap; gap: 12px; }
+.legal__block p + p { margin-top: 12px; }
+.espace { height: clamp(48px, 7vw, 96px); }
+#prix, #forfait { scroll-margin-top: 100px; }
+@media (max-width: 900px) { .faq__grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .faq__list { padding: 8px 20px; } .voir__list .btn { width: 100%; } }

@@ -1,788 +1,615 @@
-<!doctype html>
-<html lang="fr-FR" prefix="og: https://ogp.me/ns#">
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salon de Coiffure L'Isle-sur-la-Sorgue | Coupe & Couleur | Hair d'Aujourd'hui</title>
-  <meta name="description" content="Hair d'Aujourd'hui, votre salon de coiffure à L'Isle-sur-la-Sorgue. Coupe, couleur, brushing. Réservez votre créneau dès aujourd'hui !">
-	<link rel="canonical" href="https://coiffure-hairdaujourdhui.fr/" />
-  <link rel="icon" type="image/png" href="favicon.png" width="32" height="32" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coiffeur à L'Isle-sur-la-Sorgue | L'Hair d'Aujourd'hui</title>
+  <meta name="description" content="Salon de coiffure au centre commercial Super U de L'Isle-sur-la-Sorgue : coupe, couleur végétale, balayage, spa du cheveu. Du mardi au samedi. 04 90 38 67 34.">
+  <link rel="canonical" href="https://coiffure-hairdaujourdhui.fr/">
+  <meta name="theme-color" content="#fff6d2">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coiffeur à L'Isle-sur-la-Sorgue | L'Hair d'Aujourd'hui">
+  <meta property="og:description" content="Salon de coiffure au centre commercial Super U de L'Isle-sur-la-Sorgue : coupe, couleur végétale, balayage, spa du cheveu. Du mardi au samedi. 04 90 38 67 34.">
+  <meta property="og:url" content="https://coiffure-hairdaujourdhui.fr/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="L'Hair d'Aujourd'hui">
+  <meta property="og:image" content="https://coiffure-hairdaujourdhui.fr/assets/img/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel4.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Roboto+Slab:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel4.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/ajouts.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --marron:       #97774a;
-      --marron-dark:  #7a5f38;
-      --marron-light: #c4a47a;
-      --beige:        #f5f0e8;
-      --beige-dark:   #ede5d5;
-      --cream:        #faf8f4;
-      --text:         #3a2e1e;
-      --text-light:   #7a6a55;
-      --white:        #ffffff;
-      --font-head:    'Cormorant Garamond', Georgia, serif;
-      --font-body:    'Raleway', sans-serif;
-      --nav-h:        70px;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: var(--font-body);
-      font-size: 16px;
-      line-height: 1.75;
-      color: var(--text);
-      background: var(--cream);
-    }
-
-    img { display: block; max-width: 100%; height: auto; }
-    a   { color: inherit; text-decoration: none; }
-
-    /* ─── HEADER ─────────────────────────────── */
-    header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      height: var(--nav-h);
-      background: rgba(250,248,244,0.97);
-      backdrop-filter: blur(6px);
-      border-bottom: 1px solid var(--beige-dark);
-      display: flex;
-      align-items: center;
-    }
-
-    .header-inner {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 1.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-	.cta-tel {
-      display: inline-flex;
-      align-items: center;
-      gap: .6rem;
-      font-family: var(--font-head);
-      font-size: .8rem;
-      font-weight: 400;
-      color: var(--marron);
-      letter-spacing: .08em;
-      transition: color .2s;
-    }
-h3 {
-	font-family: 'MonteCarlo', cursive;
-	color: #000;
-	font-size: 3em;
-	font-weight: 100;
-}
-    .logo {
-      font-family: var(--font-head);
-      font-size: 1.4rem;
-      font-weight: 600;
-      letter-spacing: .12em;
-      color: var(--marron);
-      text-transform: uppercase;
-      line-height: 1.2;
-    }
-
-    nav ul {
-      list-style: none;
-      display: flex;
-      gap: 2rem;
-    }
-
-    nav a {
-      font-size: .8rem;
-      font-weight: 500;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--text-light);
-      transition: color .2s;
-      position: relative;
-      padding-bottom: 3px;
-    }
-
-    nav a::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0;
-      width: 0; height: 1px;
-      background: var(--marron);
-      transition: width .2s;
-    }
-
-    nav a:hover { color: var(--marron); }
-    nav a:hover::after { width: 100%; }
-
-    /* hamburger */
-    .burger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-      background: none;
-      border: none;
-    }
-    .burger span {
-      display: block;
-      width: 24px; height: 2px;
-      background: var(--marron);
-      border-radius: 2px;
-      transition: transform .3s, opacity .3s;
-    }
-    .burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .burger.open span:nth-child(2) { opacity: 0; }
-    .burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    /* mobile nav drawer */
-    .nav-drawer {
-      display: none;
-      position: fixed;
-      top: var(--nav-h); left: 0; right: 0;
-      background: var(--cream);
-      border-bottom: 1px solid var(--beige-dark);
-      z-index: 99;
-      padding: 1.5rem;
-    }
-    .nav-drawer.open { display: block; }
-    .nav-drawer ul { flex-direction: column; gap: 0; }
-    .nav-drawer li { border-bottom: 1px solid var(--beige-dark); }
-    .nav-drawer a {
-      display: block;
-      padding: .9rem 0;
-      font-size: .9rem;
-      color: var(--text);
-    }
-
-    /* ─── CAROUSEL ───────────────────────────── */
-    .carousel-section {
-  margin-top: var(--nav-h);
-  position: relative;
-  height: calc(100vh - var(--nav-h));
-  min-height: 420px;
-  overflow: hidden;
-}
-
-/* Tablette */
-@media (max-width: 900px) {
-  .carousel-section {
-    height: 60vw;
-    min-height: 320px;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "@id": "https://coiffure-hairdaujourdhui.fr/#salon",
+    "name": "L'Hair d'Aujourd'hui",
+    "telephone": "+33490386734",
+    "url": "https://coiffure-hairdaujourdhui.fr/",
+    "image": "https://coiffure-hairdaujourdhui.fr/assets/img/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel4.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "82 Chemin des Espélugues, Centre commercial Super U",
+      "postalCode": "84800",
+      "addressLocality": "L'Isle-sur-la-Sorgue",
+      "addressCountry": "FR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 43.92425, "longitude": 5.06313 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00" }
+    ],
+    "sameAs": ["https://www.facebook.com/lhairdaujourdhui/"]
   }
-}
-
-/* Mobile */
-@media (max-width: 680px) {
-  .carousel-section {
-    height: 70vw;
-    min-height: 260px;
-  }
-  .slide-content h1 {
-    font-size: 2rem;
-  }
-  .slide-content h2 {
-    font-size: .65rem;
-    letter-spacing: .2em;
-  }
-}
-
-/* Très petit écran */
-@media (max-width: 380px) {
-  .carousel-section {
-    height: 80vw;
-    min-height: 220px;
-  }
-  }
-
-    .slide {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      transition: opacity 1s ease;
-      background-size: cover;
-      background-position: center;
-    }
-    .slide.active { opacity: 1; }
-
-    .slide::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: rgba(40,28,12,.38);
-    }
-
-    .slide-content {
-      position: relative;
-      text-align: center;
-      color: var(--white);
-      padding: 2rem;
-    }
-
-    .slide-content h1 {
-      font-family: var(--font-head);
-      font-size: clamp(2.8rem, 8vw, 6rem);
-      font-weight: 300;
-      letter-spacing: .15em;
-      line-height: 1.1;
-      margin-bottom: .6rem;
-    }
-
-    .slide-content h2 {
-      font-family: var(--font-body);
-      font-size: clamp(.75rem, 2vw, 1rem);
-      font-weight: 400;
-      letter-spacing: .35em;
-      text-transform: uppercase;
-      opacity: .88;
-    }
-
-    .slide.pict-1 { background-image: url('https://res.cloudinary.com/ddpeetkek/image/upload/v1784034377/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel1.jpg'); }
-    .slide.pict-2 { background-image: url('https://res.cloudinary.com/ddpeetkek/image/upload/v1784034391/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel2.jpg'); }
-    .slide.pict-3 { background-image: url('https://res.cloudinary.com/ddpeetkek/image/upload/v1784034403/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel3.jpg'); }
-    .slide.pict-4 { background-image: url('https://res.cloudinary.com/ddpeetkek/image/upload/v1784034421/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel4.jpg'); }
-
-    .carousel-dots {
-      position: absolute;
-      bottom: 1.5rem;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 8px;
-      z-index: 2;
-    }
-    .dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: rgba(255,255,255,.45);
-      cursor: pointer;
-      border: none;
-      transition: background .3s, transform .3s;
-    }
-    .dot.active {
-      background: var(--white);
-      transform: scale(1.3);
-    }
-
-    .arrow-down {
-      position: absolute;
-      bottom: 2rem;
-      right: 2rem;
-      z-index: 2;
-      color: rgba(255,255,255,.7);
-      font-size: 1.6rem;
-      animation: bounce 1.8s infinite;
-    }
-    @keyframes bounce {
-      0%, 100% { transform: translateY(0); }
-      50%       { transform: translateY(8px); }
-    }
-
-    /* ─── PRESENTATION ───────────────────────── */
-    .bg-beige { background: var(--beige); }
-
-    .section-pres {
-      padding: 5rem 1.5rem;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .pres-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-    }
-
-    .pres-col h3 {
-      <!--font-family: var(--font-head);-->
-	  font-family: 'MonteCarlo', cursive;
-      font-size: 2.5rem;
-      font-weight: 400;
-      color: var(--marron);
-      text-align: center;
-      margin-bottom: 1.25rem;
-      letter-spacing: .03em;
-    }
-
-    .pres-col img {
-      width: 100%;
-      aspect-ratio: 4/3;
-      object-fit: cover;
-      border: 4px solid var(--white);
-      outline: 1px solid var(--marron-light);
-      margin-bottom: 1.25rem;
-    }
-
-    .pres-col p {
-      color: var(--text-light);
-      font-size: .93rem;
-      text-align: justify;
-      margin-bottom: .75rem;
-    }
-
-    .divider {
-      width: 100%;
-      height: 1px;
-      background: var(--marron-light);
-      border: none;
-      margin: 1.5rem 0;
-    }
-
-    .bandeau {
-      display: block;
-      text-align: center;
-      font-size: 1.5rem;
-      color: var(--marron-light);
-    }
-
-    /* ─── IMAGE GRID ─────────────────────────── */
-    .photo-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-    }
-
-    .photo-grid img {
-      width: 100%;
-      aspect-ratio: 1;
-      object-fit: cover;
-      display: block;
-      transition: transform .4s;
-    }
-    .photo-grid div:hover img { transform: scale(1.04); }
-    .photo-grid div { overflow: hidden; }
-
-    /* ─── BANNER ─────────────────────────────── */
-    .bg-marron {
-      background: var(--marron-dark);
-      color: var(--white);
-      text-align: center;
-      padding: 3.5rem 1.5rem;
-    }
-
-    .bg-marron h3 {
-      <!--font-family: var(--font-head);-->
-	  font-family: 'MonteCarlo', cursive;
-      font-size: clamp(1.5rem, 3vw, 2.3rem);
-      font-weight: 300;
-      letter-spacing: .06em;
-      line-height: 1.65;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-
-    /* ─── FOOTER ─────────────────────────────── */
-    footer {
-      background: var(--text);
-      color: rgba(255,255,255,.75);
-      padding: 2.5rem 1.5rem;
-    }
-
-    .footer-grid {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 2rem;
-      align-items: center;
-    }
-
-    footer ul { list-style: none; }
-    footer li { margin-bottom: .5rem; font-size: .88rem; }
-    footer a { color: rgba(255,255,255,.7); transition: color .2s; }
-    footer a:hover { color: var(--marron-light); }
-    footer i { margin-right: .4rem; color: var(--marron-light); }
-
-    .footer-center { text-align: center; font-size: .88rem; }
-    .footer-right  { text-align: right; }
-
-    /* ─── RESPONSIVE ─────────────────────────── */
-    @media (max-width: 900px) {
-      .pres-grid { grid-template-columns: 1fr; gap: 3rem; }
-      .photo-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-grid { grid-template-columns: 1fr; text-align: center; }
-      .footer-right { text-align: center; }
-    }
-
-    @media (max-width: 680px) {
-      nav { display: none; }
-      .burger { display: flex; }
-      .logo { font-size: 1.1rem; }
-      .slide-content h1 { font-size: 2.4rem; }
-      .photo-grid { grid-template-columns: 1fr 1fr; }
-    }
-
-    @media (max-width: 420px) {
-      .photo-grid { grid-template-columns: 1fr; }
-    }
-</style>
-
- 
+  </script>
 </head>
-
 <body>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://coiffure-hairdaujourdhui.fr/"
-  },
-  "headline": "Salon de coiffure à l'isle sur la sorgue - Coupe & couleur",
-  "description": "Hair d'Aujourd'hui, votre salon de coiffure mixte à L'Isle-sur-la-Sorgue. Coupe, couleur, brushing, soin du cheveu, produits végétaux. Réservez votre créneau dès aujourd'hui !",
-  "image": "https://res.cloudinary.com/ddpeetkek/image/upload/v1784034377/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel1.jpg",  
-  "author": {
-    "@type": "Organization",
-    "name": "hairdaujourdhui",
-    "url": "https://coiffure-hairdaujourdhui.fr/"
-  },  
-  "publisher": {
-    "@type": "Organization",
-    "name": "https://coiffure-hairdaujourdhui.fr/",
-    "logo": {
-      "@type": "ImageObject",
-      "url": ""
-    }
-  },
-  "datePublished": "",
-  "dateModified": "2026-08-14"
-}
-</script>
-  <!-- HEADER -->
-  <header>
-    <div class="header-inner">
-      <a href="https://coiffure-hairdaujourdhui.fr" class="logo">L'Hair<br>d'Aujourd'hui</a>
 
-      <nav id="mainNav">
-        <ul>
-          <!--<li><a href="tel:+33490386734">CLIQUEZ POUR APPELER</a></li>-->
-          <li><a href="produits-naturels.html">Produits naturels</a></li>
-          <li><a href="spa-cheveu.html">Spa du cheveu</a></li>
-          <li><a href="tarifs.html">Prestations &amp; tarifs</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+  <a class="skip" href="#salon">Aller au contenu</a>
+
+  <!-- Curseur (desktop) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="./" aria-label="L'Hair d'Aujourd'hui — accueil">L'Hair <span>d'Aujourd'hui</span></a>
+
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="./" aria-current="page">Accueil</a>
+      <a href="a-propos">À propos</a>
+      <a href="services">Services</a>
+      <a href="contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="btn btn--ghost btn--sm" href="#visite" data-magnetic><span class="btn__label">Nous trouver</span></a>
+      <a class="btn btn--primary btn--sm" href="tel:+33490386734" data-magnetic><span class="btn__label">Prendre RDV</span></a>
     </div>
+
+    <button class="nav__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+    <span class="nav__progress" aria-hidden="true"></span>
   </header>
 
-  <!-- MOBILE DRAWER -->
-  <div class="nav-drawer" id="drawer">
-    <ul>
-      <!--<li><a href="index.html">Le salon</a></li>-->
-      <li><a href="produits-naturels.html">Produits naturels</a></li>
-      <li><a href="spa-cheveu.html">Spa du cheveu</a></li>
-      <li><a href="tarifs.html">Prestations &amp; tarifs</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-	<br>&nbsp;<br>&nbsp;<br>
-	  <h1 align="center">Salon de Coiffure<br>L'Isle-sur-la-Sorgue</h1>
-  <!-- CAROUSEL -->
-  <section class="carousel-section" aria-label="Diaporama">
-    <div class="slide pict-1 active">
-      <div class="slide-content">
-        
-        <h2>Coupe & Couleur</h2>
-      </div>
+  <!-- Menu mobile -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Menu mobile">
+      <a href="./"><span>Accueil</span></a>
+      <a href="a-propos"><span>À propos</span></a>
+      <a href="services"><span>Services</span></a>
+      <a href="contact"><span>Contact</span></a>
+    </nav>
+    <div class="menu__foot">
+      <p>82 Chem. des Espélugues<br>Centre commercial Super U<br>84800 L'Isle-sur-la-Sorgue</p>
+      <a class="btn btn--primary" href="tel:+33490386734"><span class="btn__label">04 90 38 67 34</span></a>
     </div>
-    <div class="slide pict-2">
-      <div class="slide-content">
-        <!--<h1></h1>-->
-        <h2>Produits végétaux &amp; naturels</h2>
-      </div>
-    </div>
-    <div class="slide pict-4">
-      <div class="slide-content">
-        <!--<h1>L'Hair<br>d'Aujourd'hui</h1>-->
-        <h2>Une ambiance conviviale</h2>
-      </div>
-    </div>
-    <div class="slide pict-3">
-      <div class="slide-content">
-        <!--<h1>L'Hair<br>d'Aujourd'hui</h1>-->
-        <h2>Spa du cheveu</h2>
-      </div>
-    </div>
-
-    <div class="carousel-dots">
-      <button class="dot active" data-idx="0" aria-label="Diapositive 1"></button>
-      <button class="dot" data-idx="1" aria-label="Diapositive 2"></button>
-      <button class="dot" data-idx="2" aria-label="Diapositive 3"></button>
-      <button class="dot" data-idx="3" aria-label="Diapositive 4"></button>
-    </div>
-
-    <a href="#presentation" class="arrow-down" aria-label="Défiler vers le bas">
-      <i class="fa fa-angle-double-down"></i>
-    </a>
-  </section>
-
-  <!-- PRÉSENTATION -->
-  <section class="bg-beige" id="presentation">
-    <div class="section-pres">
-      <div class="pres-grid">
-
-        <div class="pres-col">
-          <h3>Notre Salon de Coiffure</h3>
-          <img src="https://res.cloudinary.com/ddpeetkek/image/upload/v1784034305/accueil-notre-salon.jpg" alt="Salon de coiffure L'Isle-sur-la-Sorgue" class="img-cadre">
-          <p>Votre coiffeur l'Hair d'Aujourd'hui est heureux de vous accueillir dans son salon à L'Isle-sur-la-Sorgue. Vous serez pris en charge par une équipe de coiffeuses qualifiées. Prestations de qualité et ambiance chaleureuse et conviviale pour un réel moment de bien-être.</p>
-          <p>Coupes classiques ou spéciales, soins et colorations aux huiles végétales, mèches ou balayage végétal, taille barbe, coupe enfant, mariée… Nous nous occuperons avec soin de toutes vos demandes.</p>
-          <hr class="divider">
-          <span class="bandeau"><i class="fa fa-scissors"></i></span>
-        </div>
-
-        <div class="pres-col">
-          <h3>Des Produits Naturels</h3>
-          <img src="https://res.cloudinary.com/ddpeetkek/image/upload/v1784034273/accueil-nos-produits.jpg" alt="Coiffeur à l'Isle sur la Sorgue" class="img-cadre">
-          <p>Votre coiffeur l'Hair d'Aujourd'hui travaille avec des produits naturels et végétaux <a href="https://vegetalement.com/" rel="noopener" target="_blank"><u>Végétalement Provence</u></a> afin de s'inscrire dans une démarche écologique et responsable. Ces produits respecteront l'essence de votre cuir chevelu et de votre cheveu.</p>
-          <p>Nous utilisons ces produits naturels ou 100 % végétaux dans nos prestations de coiffure, teinture, colorations, shampoings… Nos produits naturels de coiffure et cosmétiques sont également disponibles à la vente.</p>
-          <hr class="divider">
-          <span class="bandeau"><i class="fa fa-leaf"></i></span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PHOTOS GRID -->
-  <div class="photo-grid" aria-label="Galerie photos">
-    <div><img src="https://res.cloudinary.com/ddpeetkek/image/upload/v1784035253/coiffeur-hairdaujourdhui-isle-sorgue-new-home1.jpg" alt="Photo salon 1"></div>
-    <div><img src="https://res.cloudinary.com/ddpeetkek/image/upload/v1779803510/coiffeur-hairdaujourdhui-isle-sorgue-home2.jpg" alt="Photo salon 2"></div>
-    <div><img src="https://res.cloudinary.com/ddpeetkek/image/upload/v1784034361/coiffeur-hairdaujourdhui-isle-sorgue-new-home3.jpg" alt="Photo salon 3"></div>
-    <div><img src="https://res.cloudinary.com/ddpeetkek/image/upload/v1779803511/coiffeur-hairdaujourdhui-isle-sorgue-home4.jpg" alt="Photo salon 4"></div>
   </div>
 
-  <!-- BANNIÈRE -->
-  <section class="bg-marron">
-  
-    <h3>Toute l'équipe de l'Hair d'aujourd'hui vous accueille<br>du mardi au samedi dans son salon de coiffure<br>à l'Isle-sur-la-Sorgue</h3>
-	
-	<!--<p align="center">&copy; 2026 L'Hair d'Aujourd'hui | <i class="fa fa-facebook"></i> &nbsp;<a href="https://www.facebook.com/lhairdaujourdhui/" target="_blank" rel="noopener"><u>Facebook</u></a> | <i class="fa fa-map-marker"></i> &nbsp;<a href="contact.html"><u>Contactez-nous</u></a> | <i class="fa fa-phone"></i> &nbsp;04 90 38 67 34 | <i class="fa fa-align-center"></i> &nbsp;<a href="mentions.html"><u>Mentions légales</u></a></p>-->
-  </section>
+  <main>
 
-  <!-- FOOTER -->
-  
-  
-  <footer>
-    <div class="footer-grid">
-      <ul>
-        
-        <li>&copy; 2026 <a href="https://coiffure-hairdaujourdhui.fr"><u>coiffure-hairdaujourdhui.fr</u></a></li>
-      </ul>
-      <div class="footer-center">
-        
-        <p><i class="fa fa-map-marker"></i><a href="contact.html"><u>Contactez-nous</u></a></p>
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Présentation du salon">
+      <div class="hero__frame">
+        <div class="hero__media">
+          <img class="hero__img" src="assets/img/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel4.jpg" alt="L'intérieur du salon L'Hair d'Aujourd'hui, ses murs jaunes et ses produits végétaux" width="1800" height="1350" fetchpriority="high">
+          <div class="hero__flip" aria-hidden="true">
+            <img src="assets/img/coiffure-mariee-isle-sorgue-2.jpg" alt="">
+            <img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-new-home1.jpg" alt="">
+            <img src="assets/img/accueil-nos-produits.jpg" alt="">
+            <img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-home4.jpg" alt="">
+          </div>
+          <div class="hero__scrim"></div>
+        </div>
+
+        <div class="hero__content">
+          <h1 class="hero__kicker">
+            <span class="tag tag--light">Coiffeur à L'Isle-sur-la-Sorgue</span>
+            <span class="tag tag--light">Salon mixte</span>
+          </h1>
+          <p class="hero__title">Coupe &amp; couleur,<br>au naturel.</p>
+          <p class="hero__lead">Dames, hommes et enfants&nbsp;: une équipe de coiffeurs/coiffeuses qualifiés, des produits végétaux et une ambiance chaleureuse pour un vrai moment de bien-être.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="tel:+33490386734" data-magnetic>
+              <span class="btn__label">Prendre rendez-vous</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--light" href="#salon" data-magnetic><span class="btn__label">Découvrir le salon</span></a>
+          </div>
+        </div>
+
+        <div class="hero__bar">
+          <p>Mar – Ven · 9h – 19h<br>Samedi · 9h – 18h</p>
+          <a class="hero__scroll" href="#salon" aria-label="Défiler vers le salon"><span class="hero__scroll-dot"></span></a>
+          <p class="hero__bar-r">82 Chem. des Espélugues<br>C.C. Super U</p>
+        </div>
       </div>
-      <div class="footer-right">
+
+      <!-- Intro (animation d'entrée) -->
+      <div class="intro" aria-hidden="true">
+        <span class="intro__word intro__word--l">L'Hair</span>
+        <span class="intro__word intro__word--r">d'Aujourd'hui</span>
+        <span class="intro__count"><span class="intro__num">000</span></span>
+        <span class="intro__meta">Salon de coiffure mixte<br>L'Isle-sur-la-Sorgue</span>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <section class="ticker" aria-label="Nos prestations en bref">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>Coupe femme</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+          <span>Coloration végétale</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+          <span>Coupe homme</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+          <span>Balayage</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+          <span>Spa du cheveu</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+          <span>Coupe enfant</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+          <span>Chignon &amp; mariée</span><svg class="ticker__star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LE SALON ============ -->
+    <section class="salon section" id="salon">
+      <div class="container">
+        <span class="tag" data-reveal>01 — Le salon</span>
+
+        <p class="statement" data-words>
+          Votre coiffeur l'Hair d'Aujourd'hui vous accueille à L'Isle-sur-la-Sorgue
+          <span class="pill-img"><img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-home4.jpg" alt="" loading="lazy"></span>
+          avec une équipe de coiffeurs/coiffeuses qualifiés, des prestations de qualité
+          <span class="pill-img"><img src="assets/img/coiffure-mariee-isle-sorgue-1.jpg" alt="" loading="lazy"></span>
+          et une ambiance chaleureuse, pour un réel moment de bien-être.
+        </p>
+
+        <div class="salon__grid">
+          <figure class="salon__figure media-reveal">
+            <img src="assets/img/accueil-notre-salon.jpg" alt="La devanture du salon L'Hair d'Aujourd'hui au centre commercial Super U" loading="lazy" data-parallax="12">
+            <figcaption class="tag tag--fill">Centre commercial Super U</figcaption>
+          </figure>
+
+          <div class="salon__text">
+            <h2 class="h-lg" data-lines>Toutes vos envies, prises en charge avec soin.</h2>
+            <p class="lead" data-reveal>Coupes classiques ou spéciales, soins et colorations aux huiles végétales, mèches ou balayage végétal, coupe enfant, mariée… Nous nous occuperons avec soin de toutes vos demandes.</p>
+
+            <dl class="stats">
+              <div class="stat" data-reveal>
+                <dt class="stat__num"><span data-count="3">3</span></dt>
+                <dd>univers&nbsp;: dames, hommes &amp; enfants</dd>
+              </div>
+              <div class="stat" data-reveal>
+                <dt class="stat__num"><span data-count="100">100</span><small>%</small></dt>
+                <dd>végétale, la coloration plantes</dd>
+              </div>
+              <div class="stat" data-reveal>
+                <dt class="stat__num"><span data-count="4">4</span></dt>
+                <dd>éléments pour le Spa du cheveu</dd>
+              </div>
+              <div class="stat" data-reveal>
+                <dt class="stat__num"><span data-count="5">5</span><small>j/7</small></dt>
+                <dd>ouvert du mardi au samedi</dd>
+              </div>
+            </dl>
+
+            <a class="btn btn--ghost" href="a-propos" data-magnetic data-reveal>
+              <span class="btn__label">En savoir plus sur le salon</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRESTATIONS (scroll horizontal) ============ -->
+    <section class="services" id="services">
+      <div class="services__pin">
+        <div class="services__intro">
+          <span class="tag" data-reveal>02 — Prestations</span>
+          <h2 class="h-xl" data-lines>Toutes les coiffures, pour toute la famille.</h2>
+          <p class="lead" data-reveal>Du brushing du quotidien au chignon du grand jour, chaque prestation commence par un shampoing végétal et se termine par un vrai sourire.</p>
+          <p class="services__hint" data-reveal><span class="services__hint-line"></span>Faites défiler</p>
+        </div>
+
+        <div class="services__track">
+          <a class="scard" href="services#femmes" data-cursor="Découvrir">
+            <div class="scard__media"><img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-new-home1.jpg" alt="Longs cheveux bouclés travaillés au salon" loading="lazy"></div>
+            <div class="scard__body">
+              <span class="scard__num">01</span>
+              <h3>Femmes</h3>
+              <p>Coupe, brushing, coloration, soin à la kératine végétal.</p>
+              <div class="scard__foot"><span class="price">dès 24&nbsp;€</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            </div>
+          </a>
+
+          <a class="scard" href="services#hommes" data-cursor="Découvrir">
+            <div class="scard__media"><img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-home2.jpg" alt="Tondeuse, ciseaux et peigne posés sur un plateau en bois" loading="lazy"></div>
+            <div class="scard__body">
+              <span class="scard__num">02</span>
+              <h3>Hommes</h3>
+              <p>Shampoing, coupe, coiffage et tondeuse.</p>
+              <div class="scard__foot"><span class="price">dès 16&nbsp;€</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            </div>
+          </a>
+
+          <a class="scard scard--ink" href="services#enfants" data-cursor="Découvrir">
+            <div class="scard__body">
+              <span class="scard__num">03</span>
+              <h3>Enfants</h3>
+              <p class="scard__big">dès 10&nbsp;€</p>
+              <ul class="scard__list">
+                <li><span>Coupe bébé (– 3 ans)</span><b>10&nbsp;€</b></li>
+                <li><span>Coupe fille 3 – 11 ans</span><b>20&nbsp;€</b></li>
+                <li><span>Coupe garçon 3 – 11 ans</span><b>16&nbsp;€</b></li>
+              </ul>
+              <span class="tag tag--light">– 20 % de 12 à 20 ans</span>
+            </div>
+          </a>
+
+          <a class="scard" href="coloration-vegetale-balayage" data-cursor="Découvrir">
+            <div class="scard__media"><img src="assets/img/prestations-coiffeur-isle-sorgue-2.jpg" alt="Pose de mèches au salon" loading="lazy"></div>
+            <div class="scard__body">
+              <span class="scard__num">04</span>
+              <h3>Couleur &amp; balayage</h3>
+              <p>Coloration plantes 100 % végétale, huiles végétales, mèches.</p>
+              <div class="scard__foot"><span class="price">couleur dès 40&nbsp;€</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            </div>
+          </a>
+
+          <a class="scard" href="spa-du-cheveu" data-cursor="Découvrir">
+            <div class="scard__media"><img src="assets/img/spa-cheveu-coiffeur-isle-sorgue-2.jpg" alt="Modelage du cuir chevelu pendant un soin Spa du cheveu" loading="lazy"></div>
+            <div class="scard__body">
+              <span class="scard__num">05</span>
+              <h3>Spa du cheveu</h3>
+              <p>Modelages du cuir chevelu et soins végétaux, pour se détendre.</p>
+              <div class="scard__foot"><span class="price">soin végétal</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            </div>
+          </a>
+
+          <a class="scard" href="coiffure-mariage" data-cursor="Découvrir">
+            <div class="scard__media"><img src="assets/img/coiffure-mariee-isle-sorgue-2.jpg" alt="Chignon de mariée orné de fleurs" loading="lazy"></div>
+            <div class="scard__body">
+              <span class="scard__num">06</span>
+              <h3>Mariée &amp; chignons</h3>
+              <p>Forfait essai + coiffure le jour de votre mariage.</p>
+              <div class="scard__foot"><span class="price">sur devis</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            </div>
+          </a>
+
+          <a class="scard scard--cta" href="services">
+            <span class="scard__num">07</span>
+            <p class="scard__cta-title">Toutes nos prestations &amp; tarifs</p>
+            <span class="scard__cta-arrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+
+        <div class="services__bar" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUITS NATURELS ============ -->
+    <section class="naturel" id="naturel">
+      <div class="naturel__pin">
+        <div class="naturel__media">
+          <img src="assets/img/produit-naturel1.jpg" alt="Gamme de produits naturels Végétalement Provence devant le papier peint du salon" loading="lazy">
+          <div class="naturel__scrim"></div>
+        </div>
+
+        <h2 class="naturel__title" aria-label="Des produits naturels">
+          <span class="naturel__w1" aria-hidden="true">Des produits</span>
+          <span class="naturel__w2" aria-hidden="true">naturels</span>
+        </h2>
+
+        <div class="naturel__card">
+          <span class="tag">Végétalement Provence</span>
+          <p>Votre coiffeur travaille avec des produits naturels ou 100 % végétaux, dans une démarche écologique et responsable. Ils respectent l'essence de votre cuir chevelu et de votre cheveu.</p>
+        </div>
+      </div>
+
+      <div class="container naturel__grid">
+        <article class="fcard" data-reveal>
+          <div class="fcard__media"><img src="assets/img/produit-naturel2.jpg" alt="Shampoings et soins naturels en vente au salon" loading="lazy"></div>
+          <h3>Soins &amp; shampoings</h3>
+          <p>Shampoings et soins hydratants, nourrissants, antioxydants et purifiants, ainsi qu'une gamme de coiffants — gels, cires, pommades — dans le respect de la nature.</p>
+        </article>
+        <article class="fcard" data-reveal>
+          <div class="fcard__media"><img src="assets/img/accueil-nos-produits.jpg" alt="Préparation d'une coloration végétale à base de plantes" loading="lazy"></div>
+          <h3>Coloration plantes</h3>
+          <p>Des colorations 100 % naturelles à base de plantes qui renforcent la fibre du cheveu. Plusieurs pigments au choix pour un rendu naturel et brillant.</p>
+        </article>
+        <article class="fcard" data-reveal>
+          <div class="fcard__media"><img src="assets/img/produits-naturels-coiffeur-isle-sorgue-2.jpg" alt="Produits de coloration aux huiles végétales" loading="lazy"></div>
+          <h3>Huiles végétales</h3>
+          <p>La coloration aux huiles essentielles naturelles&nbsp;: un réel bienfait pour le cheveu, le respect du cuir chevelu, une belle tenue et une brillance incomparable.</p>
+        </article>
+      </div>
+      <p class="container naturel__note" data-reveal>Nos produits naturels de coiffure et cosmétiques sont également <strong>disponibles à la vente au salon.</strong></p>
+    </section>
+
+    <!-- ============ SPA DU CHEVEU ============ -->
+    <section class="spa" id="spa">
+      <div class="spa__panel">
+        <div class="container">
+          <div class="spa__head">
+            <div class="spa__intro">
+              <span class="tag tag--light" data-reveal>03 — Spa du cheveu</span>
+              <h2 class="h-xl" data-lines>Une parenthèse anti-stress, du bout des doigts.</h2>
+              <p class="lead" data-reveal>Des modelages énergétiques et revitalisants pour votre cheveu et votre cuir chevelu. Un vrai moment de détente et de bien-être.</p>
+              <div class="spa__ctas" data-reveal>
+                <a class="btn btn--primary" href="tel:+33490386734" data-magnetic><span class="btn__label">Réserver un soin</span></a>
+                <a class="btn btn--light" href="spa-du-cheveu" data-magnetic><span class="btn__label">Le Spa en détail</span></a>
+              </div>
+            </div>
+            <figure class="spa__figure media-reveal">
+              <img src="assets/img/spa-cheveu-coiffeur-isle-sorgue-2.jpg" alt="Soin Spa du cheveu et massage du cuir chevelu" loading="lazy" data-parallax="10">
+            </figure>
+          </div>
+
+          <div class="spa__elements-head">
+            <h3 class="h-md" data-lines>Bains &amp; soins 4 éléments</h3>
+            <p data-reveal>Selon votre cuir chevelu et votre cheveu, notre équipe vous propose les produits adaptés aux bénéfices des 4 éléments.</p>
+          </div>
+
+          <div class="elements">
+            <article class="el">
+              <span class="el__num">01</span>
+              <svg class="el__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/></svg>
+              <h4>Aréa</h4>
+              <p>Soin aérien, légèreté et volume pour les cheveux fins.</p>
+            </article>
+            <article class="el">
+              <span class="el__num">02</span>
+              <svg class="el__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+              <h4>Aqua</h4>
+              <p>Hydratation profonde, souplesse et brillance retrouvées.</p>
+            </article>
+            <article class="el">
+              <span class="el__num">03</span>
+              <svg class="el__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.6 1 2.6 2 3 0-3 .5-5.5.5-8z"/></svg>
+              <h4>Fuego</h4>
+              <p>Énergie et vitalité, pour redonner force à la fibre capillaire.</p>
+            </article>
+            <article class="el">
+              <span class="el__num">04</span>
+              <svg class="el__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 15c0-3-2.5-5-7-5 0 4 2.5 5 7 5zM5 21h14"/></svg>
+              <h4>Terra</h4>
+              <p>Ancrage et nourriture, pour les cheveux secs et fragilisés.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SAVOIR-FAIRE / GALERIE ============ -->
+    <section class="galerie section" id="galerie">
+      <div class="container galerie__head">
+        <span class="tag" data-reveal>04 — Savoir-faire</span>
+        <h2 class="h-xl" data-lines>Coupes classiques ou spéciales, chignons &amp; mariées.</h2>
+        <p class="lead" data-reveal>Pour le jour J, nous proposons un forfait essai + coiffure le jour de votre mariage, avec plusieurs formules au choix.</p>
+      </div>
+
+      <div class="galerie__cols">
+        <div class="galerie__col" data-speed="-8">
+          <img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-new-home1.jpg" alt="Boucles souples sur cheveux longs cuivrés" loading="lazy">
+          <img src="assets/img/coiffure-mariee-isle-sorgue-1.jpg" alt="Coiffure de mariée bohème" loading="lazy">
+          <img src="assets/img/contact-un.jpg" alt="Chignon réalisé au salon" loading="lazy">
+        </div>
+        <div class="galerie__col galerie__col--mid" data-speed="10">
+          <img src="assets/img/coiffure-mariee-isle-sorgue-3.jpg" alt="Coiffure bouclée pour un événement" loading="lazy">
+          <img src="assets/img/avant-apres1.jpg" alt="Avant / après d'une coloration au salon" loading="lazy">
+          <img src="assets/img/coiffure-mariee-isle-sorgue-4.jpg" alt="Chignon de mariée travaillé" loading="lazy">
+        </div>
+        <div class="galerie__col" data-speed="-14">
+          <img src="assets/img/coiffure-mariee-isle-sorgue-2.jpg" alt="Chignon de mariée fleuri" loading="lazy">
+          <img src="assets/img/coiffeur-hairdaujourdhui-isle-sorgue-home4.jpg" alt="Brushing au salon" loading="lazy">
+          <img src="assets/img/coiffure-hairdaujourdhui-isle-sur-la-sorgue-carrousel3.jpg" alt="L'espace de coiffage du salon" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TARIFS (carnet) ============ -->
+    <section class="tarifs section" id="tarifs">
+      <div class="container tarifs__grid">
+        <div class="tarifs__intro">
+          <span class="tag" data-reveal>05 — Tarifs</span>
+          <h2 class="h-xl" data-lines>Des prix clairs, comme sur un carnet.</h2>
+          <p class="lead" data-reveal>Shampoings végétaux et soins sur-mesure&nbsp;: voici nos principales prestations. Pour les mèches, balayages et coiffures événementielles, demandez-nous un devis.</p>
+          <div class="tarifs__ctas" data-reveal>
+            <a class="btn btn--primary" href="tel:+33490386734" data-magnetic><span class="btn__label">Réserver · 04 90 38 67 34</span></a>
+            <a class="btn btn--ghost" href="services" data-magnetic><span class="btn__label">Toutes les prestations</span></a>
+          </div>
+        </div>
+
+        <div class="ledger" data-reveal>
+          <div class="ledger__tabs" role="tablist" aria-label="Catégories de tarifs">
+            <button class="ledger__tab" role="tab" type="button" aria-selected="true" aria-controls="t-femmes" id="tab-femmes">Femmes</button>
+            <button class="ledger__tab" role="tab" type="button" aria-selected="false" aria-controls="t-hommes" id="tab-hommes" tabindex="-1">Hommes</button>
+            <button class="ledger__tab" role="tab" type="button" aria-selected="false" aria-controls="t-enfants" id="tab-enfants" tabindex="-1">Enfants</button>
+            <button class="ledger__tab" role="tab" type="button" aria-selected="false" aria-controls="t-mariee" id="tab-mariee" tabindex="-1">Mariée</button>
+          </div>
+
+          <div class="ledger__panel" role="tabpanel" id="t-femmes" aria-labelledby="tab-femmes">
+            <ul>
+              <li><span>Shampoing végétal + brushing</span><i></i><b>24 – 34&nbsp;€</b></li>
+              <li><span>Shampoing végétal + coupe + brushing</span><i></i><b>43 – 55&nbsp;€</b></li>
+              <li><span>Shampoing végétal + coupe + séchage</span><i></i><b>39&nbsp;€</b></li>
+              <li><span>Supplément soin végétal</span><i></i><b>8 – 11&nbsp;€</b></li>
+              <li><span>Soin à la kératine végétal</span><i></i><b>30&nbsp;€</b></li>
+              <li><span>Coloration d'oxydation aux huiles végétales, racines</span><i></i><b>40&nbsp;€</b></li>
+              <li><span>Dose supplémentaire longueur</span><i></i><b>12&nbsp;€</b></li>
+              <li><span>Coloration plante 100 % végétale</span><i></i><b>45 – 59&nbsp;€</b></li>
+              <li><span>Permanente végétale, service forme</span><i></i><b>50 – 100&nbsp;€</b></li>
+              <li><span>Mèches / balayage végétal</span><i></i><b>sur devis</b></li>
+              <li><span>Chignon, coiffure événementielle</span><i></i><b>sur devis</b></li>
+            </ul>
+          </div>
+          <div class="ledger__panel" role="tabpanel" id="t-hommes" aria-labelledby="tab-hommes" hidden>
+            <ul>
+              <li><span>Shampoing + coupe + coiffage</span><i></i><b>23&nbsp;€</b></li>
+              <li><span>Shampoing + tondeuse partout</span><i></i><b>16&nbsp;€</b></li>
+              <li><span>Service de décoloration</span><i></i><b>sur devis</b></li>
+            </ul>
+          </div>
+          <div class="ledger__panel" role="tabpanel" id="t-enfants" aria-labelledby="tab-enfants" hidden>
+            <ul>
+              <li><span>Coupe bébé <small>moins de 3 ans</small></span><i></i><b>10&nbsp;€</b></li>
+              <li><span>Coupe fille <small>de 3 à 11 ans</small></span><i></i><b>20&nbsp;€</b></li>
+              <li><span>Coupe garçon <small>de 3 à 11 ans</small></span><i></i><b>16&nbsp;€</b></li>
+              <li><span>Coupe de 12 à 20 ans</span><i></i><b>– 20 %</b></li>
+            </ul>
+          </div>
+          <div class="ledger__panel" role="tabpanel" id="t-mariee" aria-labelledby="tab-mariee" hidden>
+            <ul>
+              <li><span>Forfait essai + coiffure le jour J</span><i></i><b>sur devis</b></li>
+            </ul>
+            <p class="ledger__note">Plusieurs formules au choix — n'hésitez pas à nous contacter au 04 90 38 67 34.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUESTIONS ============ -->
+    <section class="section faq" id="questions">
+      <div class="container faq__grid">
+        <div class="faq__intro">
+          <span class="tag" data-reveal>06 — Questions fréquentes</span>
+          <h2 class="h-xl" data-lines>Avant de venir.</h2>
+        </div>
+        <div class="faq__list" data-reveal>
+          <details>
+            <summary>Quels jours le salon est-il ouvert&nbsp;?</summary>
+            <p>Du mardi au vendredi de 9h à 19h, et le samedi de 9h à 18h. Le salon est fermé le dimanche et le lundi.</p>
+          </details>
+          <details>
+            <summary>Où se trouve le salon&nbsp;?</summary>
+            <p>Au centre commercial Super U, 82 chemin des Espélugues, à L'Isle-sur-la-Sorgue.</p>
+          </details>
+          <details>
+            <summary>Combien coûte une coupe femme&nbsp;?</summary>
+            <p>Le shampoing végétal, la coupe et le brushing coûtent de 43 à 55&nbsp;€. Avec un simple séchage, comptez 39&nbsp;€. <a href="services#tarifs">Voir tous les tarifs</a>.</p>
+          </details>
+          <details>
+            <summary>Combien coûte une coloration végétale&nbsp;?</summary>
+            <p>La coloration plante 100 % végétale coûte de 45 à 59&nbsp;€. <a href="coloration-vegetale-balayage">En savoir plus sur la couleur</a>.</p>
+          </details>
+          <details>
+            <summary>Coiffez-vous les hommes et les enfants&nbsp;?</summary>
+            <p>Oui. La coupe homme avec shampoing et coiffage est à 23&nbsp;€. La coupe est à 10&nbsp;€ avant 3 ans, puis de 3 à 11 ans à 16&nbsp;€ pour un garçon et 20&nbsp;€ pour une fille.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOUS TROUVER ============ -->
+    <section class="visite section" id="visite">
+      <div class="container visite__grid">
+        <div class="visite__info">
+          <span class="tag" data-reveal>07 — Nous trouver</span>
+          <h2 class="h-xl" data-lines>Toute l'équipe vous accueille du mardi au samedi.</h2>
+
+          <div class="visite__blocks">
+            <div data-reveal>
+              <h3 class="label">Adresse</h3>
+              <p>82 Chem. des Espélugues<br>Centre commercial Super U<br>84800 L'Isle-sur-la-Sorgue</p>
+            </div>
+            <div data-reveal>
+              <h3 class="label">Horaires</h3>
+              <ul class="hours">
+                <li><span>Lundi</span><i></i><b>Fermé</b></li>
+                <li><span>Mardi – Vendredi</span><i></i><b>9h – 19h</b></li>
+                <li><span>Samedi</span><i></i><b>9h – 18h</b></li>
+                <li><span>Dimanche</span><i></i><b>Fermé</b></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="visite__ctas" data-reveal>
+            <a class="btn btn--primary" href="tel:+33490386734" data-magnetic>
+              <svg class="i i--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              <span class="btn__label">04 90 38 67 34</span>
+            </a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=82+Chemin+des+Esp%C3%A9lugues+84800+L%27Isle-sur-la-Sorgue" target="_blank" rel="noopener" data-magnetic><span class="btn__label">Itinéraire</span></a>
+          </div>
+        </div>
+
+        <div class="visite__map media-reveal">
+          <iframe title="Plan d'accès au salon L'Hair d'Aujourd'hui" src="https://www.google.com/maps?q=82+Chemin+des+Esp%C3%A9lugues,+84800+L%27Isle-sur-la-Sorgue&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="visite__badge">
+            <strong>L'Hair d'Aujourd'hui</strong>
+            <span>Centre commercial Super U</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__cta">
+      <h2 class="h-xl" data-lines>Envie de changement&nbsp;? On s'occupe de tout.</h2>
+      <div class="footer__cta-btns" data-reveal>
+        <a class="btn btn--primary" href="tel:+33490386734" data-magnetic><span class="btn__label">Prendre rendez-vous</span></a>
+        <a class="btn btn--light" href="contact" data-magnetic><span class="btn__label">Nous contacter</span></a>
+      </div>
+    </div>
+
+    <div class="container footer__cols">
+      <div>
+        <h3 class="label">Navigation</h3>
         <ul>
-          <li><i class="fa fa-align-center"></i><a href="mentions.html"><u>Mentions légales</u></a></li>
-          
+          <li><a href="./">Accueil</a></li>
+          <li><a href="a-propos">À propos</a></li>
+          <li><a href="services">Services</a></li>
+          <li><a href="contact">Contact</a></li>
         </ul>
-		
       </div>
+      <div>
+        <h3 class="label">Services</h3>
+        <ul>
+          <li><a href="services#naturel">Produits naturels</a></li>
+          <li><a href="coloration-vegetale-balayage">Coloration végétale &amp; balayage</a></li>
+          <li><a href="spa-du-cheveu">Spa du cheveu</a></li>
+          <li><a href="services#tarifs">Prestations &amp; tarifs</a></li>
+          <li><a href="coiffure-mariage">Coiffure de mariage</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="label">Salon</h3>
+        <p>82 Chem. des Espélugues<br>Centre commercial Super U<br>84800 L'Isle-sur-la-Sorgue</p>
+      </div>
+      <div>
+        <h3 class="label">Contact</h3>
+        <p><a href="tel:+33490386734" class="mono">04 90 38 67 34</a><br>Mar – Ven 9h – 19h<br>Sam 9h – 18h</p>
+        <a class="footer__social" href="https://www.facebook.com/lhairdaujourdhui/" target="_blank" rel="noopener">Facebook ↗</a>
+      </div>
+    </div>
+
+    <div class="footer__brand" aria-hidden="true"><span>L'Hair d'Aujourd'hui</span></div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 L'Hair d'Aujourd'hui — Salon de coiffure à L'Isle-sur-la-Sorgue</p>
+      <p><a href="mentions-legales">Mentions légales</a></p>
     </div>
   </footer>
 
-  <script>
-    // Hamburger menu
-    const burger = document.getElementById('burger');
-    const drawer = document.getElementById('drawer');
-    burger.addEventListener('click', () => {
-      const open = drawer.classList.toggle('open');
-      burger.classList.toggle('open', open);
-      burger.setAttribute('aria-expanded', open);
-    });
-    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      drawer.classList.remove('open');
-      burger.classList.remove('open');
-      burger.setAttribute('aria-expanded', false);
-    }));
+  <!-- Bouton d'appel flottant (mobile) -->
+  <a class="fab" href="tel:+33490386734" aria-label="Appeler le salon au 04 90 38 67 34">
+    <svg class="i i--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <span>Réserver</span>
+  </a>
 
-    // Carousel
-    const slides = document.querySelectorAll('.slide');
-    const dots   = document.querySelectorAll('.dot');
-    let current  = 0, timer;
-
-    function goTo(n) {
-      slides[current].classList.remove('active');
-      dots[current].classList.remove('active');
-      current = (n + slides.length) % slides.length;
-      slides[current].classList.add('active');
-      dots[current].classList.add('active');
-    }
-
-    function next() { goTo(current + 1); }
-
-    function startAuto() { timer = setInterval(next, 5000); }
-    function stopAuto()  { clearInterval(timer); }
-
-    dots.forEach(d => d.addEventListener('click', () => {
-      stopAuto();
-      goTo(+d.dataset.idx);
-      startAuto();
-    }));
-
-    startAuto();
-  </script>
-
-
-<!-- Police Premium -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<!-- Bouton téléphone Premium Luxe -->
-<a href="tel:+33490386734" class="luxury-call-btn">
-    <span class="phone-icon">✆</span>
-    <span class="btn-text">
-        <small>Réservation</small>
-        <strong>04 90 38 67 34</strong>
-    </span>
-</a>
-
-<style>
-/* BOUTON LUXE */
-.luxury-call-btn{
-    position:fixed;
-    bottom:25px;
-    right:25px;
-    display:flex;
-    align-items:center;
-    gap:14px;
-    padding:14px 22px;
-    background:linear-gradient(135deg,#111,#2b2b2b);
-    color:#fff;
-    text-decoration:none;
-    border-radius:60px;
-    box-shadow:
-        0 10px 30px rgba(0,0,0,0.35),
-        inset 0 1px 1px rgba(255,255,255,0.08);
-    z-index:99999;
-    overflow:hidden;
-    transition:all .35s ease;
-    border:1px solid rgba(212,163,115,0.35);
-    backdrop-filter:blur(8px);
-    font-family:'Poppins',sans-serif;
-}
-
-/* Effet lumineux premium */
-.luxury-call-btn::before{
-    content:'';
-    position:absolute;
-    top:0;
-    left:-120%;
-    width:80%;
-    height:100%;
-    background:linear-gradient(
-        120deg,
-        transparent,
-        rgba(255,255,255,0.18),
-        transparent
-    );
-    transition:all .7s ease;
-}
-
-.luxury-call-btn:hover::before{
-    left:140%;
-}
-
-/* Hover */
-.luxury-call-btn:hover{
-    transform:translateY(-3px) scale(1.02);
-    box-shadow:
-        0 15px 40px rgba(0,0,0,0.45),
-        0 0 20px rgba(212,163,115,0.25);
-    border-color:#d4a373;
-}
-
-/* Icône */
-.phone-icon{
-    width:52px;
-    height:52px;
-    min-width:52px;
-    border-radius:50%;
-    background:linear-gradient(135deg,#d4a373,#e6c08b);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:24px;
-    color:#111;
-    box-shadow:
-        inset 0 2px 4px rgba(255,255,255,0.4),
-        0 4px 10px rgba(0,0,0,0.25);
-    animation:pulse 2.8s infinite;
-}
-
-/* Texte */
-.btn-text{
-    display:flex;
-    flex-direction:column;
-    line-height:1.2;
-}
-
-.btn-text small{
-    font-size:11px;
-    letter-spacing:1.5px;
-    text-transform:uppercase;
-    color:#d4a373;
-    opacity:.9;
-}
-
-.btn-text strong{
-    font-size:18px;
-    font-weight:600;
-    color:#fff;
-}
-
-/* Animation subtile */
-@keyframes pulse{
-    0%{
-        box-shadow:
-            0 0 0 0 rgba(212,163,115,0.45);
-    }
-    70%{
-        box-shadow:
-            0 0 0 14px rgba(212,163,115,0);
-    }
-    100%{
-        box-shadow:
-            0 0 0 0 rgba(212,163,115,0);
-    }
-}
-
-/* MOBILE */
-@media(max-width:768px){
-
-    .luxury-call-btn{
-        left:15px;
-        right:15px;
-        bottom:15px;
-        justify-content:center;
-        padding:14px 18px;
-        border-radius:18px;
-    }
-
-    .phone-icon{
-        width:48px;
-        height:48px;
-        font-size:22px;
-    }
-
-    .btn-text strong{
-        font-size:17px;
-    }
-}
-</style>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/ajouts.js"></script>
 </body>
 </html>
